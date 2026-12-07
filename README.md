@@ -26,6 +26,14 @@ Dinuja Bold is an original typeface designed by Dinuja Elesinghe.
 
 Commercial use requires an appropriate licence. Redistribution, resale or modification without permission is prohibited.
 
+## Typeface Preview
+<img width="2486" height="3513" alt="dinuja-bold-preview" src="https://github.com/user-attachments/assets/5bf7faea-725d-4f7c-a11c-4fb3b413f8cc" />
+<img width="2559" height="3509" alt="dinuja-bold-numbers   symbols" src="https://github.com/user-attachments/assets/73b01060-51ad-467b-9770-c5acce949e35" />
+
+## Font Specimen
+[Dinuja Bold Font Specimen.pdf](https://github.com/user-attachments/files/35966037/Dinuja.Bold.Font.Specimen.pdf)
+
+
 ## Contact
 
 For commercial licensing enquiries, please contact:
