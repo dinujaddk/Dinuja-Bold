@@ -34,8 +34,11 @@ Commercial use requires an appropriate licence. Redistribution, resale or modifi
 [Dinuja Bold Font Specimen.pdf](https://github.com/user-attachments/files/35966037/Dinuja.Bold.Font.Specimen.pdf)
 
 
-## Contact
+## Contact & Purchase
+
+Buy the font:
+https://www.patreon.com/DinujaElesinghe/posts/dinuja-bold-178512664?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link
 
 For commercial licensing enquiries, please contact:
 
-Dinuja Elesinghe
+Dinuja Elesinghe (dinujaddk@gmail.com)
