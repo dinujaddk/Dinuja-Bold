@@ -36,7 +36,7 @@ Commercial use requires an appropriate licence. Redistribution, resale or modifi
 
 ## Contact & Purchase
 
-Buy the font:
+Purchase the font:
 https://www.patreon.com/DinujaElesinghe/posts/dinuja-bold-178512664?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link
 
 For commercial licensing enquiries, please contact:
